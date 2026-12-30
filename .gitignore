@@ -1,0 +1,15 @@
+# Build output
+build/
+compile_commands.json
+
+# Database files created by kvcli, such as mydb/
+*.seg
+MANIFEST
+MANIFEST.tmp
+LOCK
+
+# Editors and tools
+.cache/
+.vscode/
+.idea/
+*.swp
